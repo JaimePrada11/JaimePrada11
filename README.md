@@ -98,6 +98,10 @@
 </div>
 
 <div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/capybara.gif" alt="Pixel art capybara with a tangerine on its head walking across" />
+</div>
+
+<div align="center">
 
 **Thanks for stopping by!** Open to collaborations and new opportunities — let's talk.
 
