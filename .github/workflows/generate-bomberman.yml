@@ -22,6 +22,7 @@ jobs:
           github_user_name: JaimePrada11
           github_token: ${{ secrets.PRIVATE_CONTRIBUTIONS_TOKEN }}
           games: bomberman
+          hide_month_labels: "false"
 
       - name: Publish generated SVG
         uses: crazy-max/ghaction-github-pages@v3.1.0
