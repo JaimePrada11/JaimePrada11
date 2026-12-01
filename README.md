@@ -98,7 +98,7 @@
 </div>
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/capybara.gif" alt="Pixel art capybara with a tangerine on its head walking across" />
+  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/capybara-scene.gif" alt="Pixel art capybara walking, meeting a butterfly and eating grass" />
 </div>
 
 <div align="center">
