@@ -52,7 +52,7 @@ I build web apps end to end — APIs, databases, interfaces and AI agents.
 </div>
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/capybara-walk.gif" alt="Pixel art capybara walking, meeting a butterfly and eating grass" />
+  <img width="85%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/capybara-walk.gif" alt="Pixel art capybara walking, meeting a butterfly and eating grass" />
   <br />
   <sub>Thanks for stopping by! 🧡</sub>
 </div>
