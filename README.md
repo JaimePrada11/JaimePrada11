@@ -54,6 +54,16 @@
 
 ---
 
+## 👾 Bomberman Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/output/bomberman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/output/bomberman-contribution-graph.svg">
+  <img alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/output/bomberman-contribution-graph.svg">
+</picture>
+
+---
+
 ## 🚀 Projects
 Feel free to check out my repositories to see what I'm working on! I'm always open to collaboration and feedback.
 
