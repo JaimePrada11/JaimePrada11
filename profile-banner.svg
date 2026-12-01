@@ -1,35 +1,470 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Jaime Prada — Backend Developer</title>
-  <desc id="desc">A dark navy and teal developer banner with Java and Spring Boot focus.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="55%" stop-color="#172554"/>
-      <stop offset="100%" stop-color="#064e5b"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#818cf8"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#cbd5e1" stroke-opacity=".07" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="28" fill="url(#grid)"/>
-  <circle cx="1040" cy="32" r="190" fill="#22d3ee" fill-opacity=".08"/>
-  <circle cx="1125" cy="270" r="130" fill="#818cf8" fill-opacity=".10"/>
-  <path d="M0 245C240 205 330 330 610 260s402-95 590-47" fill="none" stroke="url(#accent)" stroke-opacity=".45" stroke-width="2"/>
-  <rect x="62" y="54" width="8" height="190" rx="4" fill="url(#accent)"/>
-  <text x="96" y="91" fill="#67e8f9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">JAIME PRADA  /  DEVELOPER PROFILE</text>
-  <text x="94" y="157" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Backend Developer</text>
-  <text x="97" y="198" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="21">Java · Spring Boot · PostgreSQL</text>
-  <text x="97" y="232" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="17">Currently exploring Node.js and Express</text>
-  <g transform="translate(930 94)">
-    <rect x="0" y="0" width="188" height="116" rx="18" fill="#0f172a" fill-opacity=".72" stroke="#67e8f9" stroke-opacity=".48"/>
-    <circle cx="24" cy="22" r="5" fill="#fb7185"/>
-    <circle cx="42" cy="22" r="5" fill="#fbbf24"/>
-    <circle cx="60" cy="22" r="5" fill="#34d399"/>
-    <path d="M61 55 43 72l18 17M127 55l18 17-18 17M105 49 83 95" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Jaime Prada — Full Stack Developer</title>
+<desc id="desc">Animated pixel-tile banner: Full Stack Developer working with Java, Spring Boot, Python, FastAPI, Node.js, React and AI agents.</desc>
+<style>
+.t rect{width:16px;height:16px;rx:4px;ry:4px}
+.t rect{animation:pulse 5.3s ease-in-out infinite}
+.l0{fill:#EEE8FA}
+.l1{fill:#DCD0F5}
+.l2{fill:#C4B1EE}
+.l3{fill:#A386E4}
+.l4{fill:#8662DA}
+.l5{fill:#6E48CF}
+.d0{animation-delay:0.00s}
+.d1{animation-delay:-0.22s}
+.d2{animation-delay:-0.44s}
+.d3{animation-delay:-0.66s}
+.d4{animation-delay:-0.88s}
+.d5{animation-delay:-1.10s}
+.d6{animation-delay:-1.32s}
+.d7{animation-delay:-1.54s}
+.d8{animation-delay:-1.76s}
+.d9{animation-delay:-1.98s}
+.d10{animation-delay:-2.20s}
+.d11{animation-delay:-2.42s}
+.d12{animation-delay:-2.64s}
+.d13{animation-delay:-2.86s}
+.d14{animation-delay:-3.08s}
+.d15{animation-delay:-3.30s}
+.d16{animation-delay:-3.52s}
+.d17{animation-delay:-3.74s}
+.d18{animation-delay:-3.96s}
+.d19{animation-delay:-4.18s}
+.d20{animation-delay:-4.40s}
+.d21{animation-delay:-4.62s}
+.d22{animation-delay:-4.84s}
+.d23{animation-delay:-5.06s}
+.k0{animation:pulse 5.3s ease-in-out infinite,spark 6s ease-in-out 0.0s infinite}
+.k1{animation:pulse 5.3s ease-in-out infinite,spark 7s ease-in-out -1.3s infinite}
+.k2{animation:pulse 5.3s ease-in-out infinite,spark 8s ease-in-out -2.6s infinite}
+.k3{animation:pulse 5.3s ease-in-out infinite,spark 9s ease-in-out -3.9s infinite}
+.k4{animation:pulse 5.3s ease-in-out infinite,spark 10s ease-in-out -5.2s infinite}
+.k5{animation:pulse 5.3s ease-in-out infinite,spark 11s ease-in-out -6.5s infinite}
+.k6{animation:pulse 5.3s ease-in-out infinite,spark 12s ease-in-out -7.8s infinite}
+.k7{animation:pulse 5.3s ease-in-out infinite,spark 13s ease-in-out -9.1s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes spark{0%,80%,100%{fill-opacity:1}88%{fill:#6E48CF;fill-opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.mono{font:600 21px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#6E48CF}
+.caret{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.fade{animation:rise .9s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style>
+<defs>
+<clipPath id="card"><rect width="1200" height="320" rx="28"/></clipPath>
+<clipPath id="c0"><rect x="72" y="198" width="0" height="34" style="rx:0;ry:0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.0813;0.1938;0.2313;1.0000" values="0.0;393.9;393.9;0.0;0.0"/></rect></clipPath>
+<clipPath id="c1"><rect x="72" y="198" width="0" height="34" style="rx:0;ry:0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.2500;0.3312;0.4437;0.4813;1.0000" values="0.0;0.0;356.0;356.0;0.0;0.0"/></rect></clipPath>
+<clipPath id="c2"><rect x="72" y="198" width="0" height="34" style="rx:0;ry:0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.5813;0.6937;0.7312;1.0000" values="0.0;0.0;330.7;330.7;0.0;0.0"/></rect></clipPath>
+<clipPath id="c3"><rect x="72" y="198" width="0" height="34" style="rx:0;ry:0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.7500;0.8313;0.9437;0.9812;1.0000" values="0.0;0.0;330.7;330.7;0.0;0.0"/></rect></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="320" fill="#F4F1EC"/>
+<g class="t">
+<rect x="682" y="2" class="l0 d10"/>
+<rect x="702" y="2" class="l1 d11"/>
+<rect x="722" y="2" class="l2 d12"/>
+<rect x="742" y="2" class="l4 d13"/>
+<rect x="762" y="2" class="l5 d14"/>
+<rect x="782" y="2" class="l5 d15"/>
+<rect x="802" y="2" class="l5 d16"/>
+<rect x="822" y="2" class="l5 d17"/>
+<rect x="842" y="2" class="l4 d18"/>
+<rect x="862" y="2" class="l3 d19"/>
+<rect x="882" y="2" class="l2 d20"/>
+<rect x="902" y="2" class="l1 d21"/>
+<rect x="922" y="2" class="l0 d22"/>
+<rect x="982" y="2" class="l0 d1"/>
+<rect x="1002" y="2" class="l1 d2"/>
+<rect x="1022" y="2" class="l2 d3"/>
+<rect x="1042" y="2" class="l2 d4"/>
+<rect x="1062" y="2" class="l1 d5"/>
+<rect x="1082" y="2" class="l0 d6"/>
+<rect x="682" y="22" class="l1 d10"/>
+<rect x="702" y="22" class="l1 d11"/>
+<rect x="722" y="22" class="l3 d12"/>
+<rect x="742" y="22" class="l4 d13"/>
+<rect x="762" y="22" class="l5 d14"/>
+<rect x="782" y="22" class="l5 d15"/>
+<rect x="802" y="22" class="l5 d16 s k1"/>
+<rect x="822" y="22" class="l5 d17"/>
+<rect x="842" y="22" class="l4 d18"/>
+<rect x="862" y="22" class="l3 d19"/>
+<rect x="882" y="22" class="l2 d20 s k7"/>
+<rect x="902" y="22" class="l1 d21"/>
+<rect x="922" y="22" class="l0 d22"/>
+<rect x="962" y="22" class="l0 d0"/>
+<rect x="982" y="22" class="l1 d1"/>
+<rect x="1002" y="22" class="l2 d2"/>
+<rect x="1022" y="22" class="l3 d3"/>
+<rect x="1042" y="22" class="l3 d4"/>
+<rect x="1062" y="22" class="l2 d5 s k1"/>
+<rect x="1082" y="22" class="l1 d6"/>
+<rect x="682" y="42" class="l1 d11"/>
+<rect x="702" y="42" class="l1 d12"/>
+<rect x="722" y="42" class="l3 d13"/>
+<rect x="742" y="42" class="l4 d14"/>
+<rect x="762" y="42" class="l5 d15"/>
+<rect x="782" y="42" class="l5 d16"/>
+<rect x="802" y="42" class="l5 d17"/>
+<rect x="822" y="42" class="l5 d18"/>
+<rect x="842" y="42" class="l4 d19"/>
+<rect x="862" y="42" class="l3 d20"/>
+<rect x="882" y="42" class="l2 d21"/>
+<rect x="902" y="42" class="l1 d22"/>
+<rect x="922" y="42" class="l0 d23"/>
+<rect x="982" y="42" class="l1 d2"/>
+<rect x="1002" y="42" class="l2 d3"/>
+<rect x="1022" y="42" class="l4 d4"/>
+<rect x="1042" y="42" class="l4 d5 s k3"/>
+<rect x="1062" y="42" class="l3 d6"/>
+<rect x="1082" y="42" class="l1 d7"/>
+<rect x="682" y="62" class="l1 d11"/>
+<rect x="702" y="62" class="l1 d12"/>
+<rect x="722" y="62" class="l3 d13"/>
+<rect x="742" y="62" class="l4 d14"/>
+<rect x="762" y="62" class="l5 d15"/>
+<rect x="782" y="62" class="l5 d16"/>
+<rect x="802" y="62" class="l5 d17"/>
+<rect x="822" y="62" class="l5 d18"/>
+<rect x="842" y="62" class="l4 d19 s k6"/>
+<rect x="862" y="62" class="l3 d20"/>
+<rect x="882" y="62" class="l2 d21"/>
+<rect x="902" y="62" class="l1 d22"/>
+<rect x="982" y="62" class="l1 d2"/>
+<rect x="1002" y="62" class="l2 d3"/>
+<rect x="1022" y="62" class="l4 d4"/>
+<rect x="1042" y="62" class="l4 d5"/>
+<rect x="1062" y="62" class="l2 d6"/>
+<rect x="1082" y="62" class="l1 d7"/>
+<rect x="1182" y="62" class="l0 d12"/>
+<rect x="682" y="82" class="l0 d12"/>
+<rect x="702" y="82" class="l1 d13"/>
+<rect x="722" y="82" class="l2 d14"/>
+<rect x="742" y="82" class="l3 d15"/>
+<rect x="762" y="82" class="l4 d16"/>
+<rect x="782" y="82" class="l5 d17"/>
+<rect x="802" y="82" class="l5 d18"/>
+<rect x="822" y="82" class="l5 d19"/>
+<rect x="842" y="82" class="l4 d20"/>
+<rect x="862" y="82" class="l2 d21"/>
+<rect x="882" y="82" class="l1 d22"/>
+<rect x="902" y="82" class="l0 d23"/>
+<rect x="982" y="82" class="l0 d3"/>
+<rect x="1002" y="82" class="l2 d4"/>
+<rect x="1022" y="82" class="l3 d5"/>
+<rect x="1042" y="82" class="l3 d6"/>
+<rect x="1062" y="82" class="l2 d7"/>
+<rect x="1082" y="82" class="l0 d8"/>
+<rect x="1162" y="82" class="l1 d12"/>
+<rect x="1182" y="82" class="l1 d13"/>
+<rect x="682" y="102" class="l0 d13"/>
+<rect x="702" y="102" class="l1 d14"/>
+<rect x="722" y="102" class="l2 d15"/>
+<rect x="742" y="102" class="l3 d16"/>
+<rect x="762" y="102" class="l4 d17"/>
+<rect x="782" y="102" class="l4 d18"/>
+<rect x="802" y="102" class="l4 d19"/>
+<rect x="822" y="102" class="l4 d20"/>
+<rect x="842" y="102" class="l3 d21"/>
+<rect x="862" y="102" class="l2 d22"/>
+<rect x="882" y="102" class="l1 d23"/>
+<rect x="902" y="102" class="l0 d0"/>
+<rect x="1002" y="102" class="l1 d5"/>
+<rect x="1022" y="102" class="l1 d6"/>
+<rect x="1042" y="102" class="l1 d7"/>
+<rect x="1062" y="102" class="l1 d8"/>
+<rect x="1082" y="102" class="l0 d9"/>
+<rect x="1142" y="102" class="l0 d12"/>
+<rect x="1162" y="102" class="l2 d13"/>
+<rect x="1182" y="102" class="l2 d14"/>
+<rect x="682" y="122" class="l0 d13"/>
+<rect x="702" y="122" class="l1 d14"/>
+<rect x="722" y="122" class="l2 d15"/>
+<rect x="742" y="122" class="l2 d16"/>
+<rect x="762" y="122" class="l3 d17"/>
+<rect x="782" y="122" class="l4 d18"/>
+<rect x="802" y="122" class="l4 d19"/>
+<rect x="822" y="122" class="l3 d20"/>
+<rect x="842" y="122" class="l3 d21"/>
+<rect x="862" y="122" class="l2 d22"/>
+<rect x="882" y="122" class="l1 d23"/>
+<rect x="902" y="122" class="l0 d0"/>
+<rect x="1002" y="122" class="l0 d5"/>
+<rect x="1022" y="122" class="l0 d6"/>
+<rect x="1042" y="122" class="l0 d7"/>
+<rect x="1062" y="122" class="l0 d8"/>
+<rect x="1142" y="122" class="l0 d12"/>
+<rect x="1162" y="122" class="l2 d13"/>
+<rect x="1182" y="122" class="l3 d14"/>
+<rect x="682" y="142" class="l0 d14"/>
+<rect x="702" y="142" class="l1 d15"/>
+<rect x="722" y="142" class="l1 d16"/>
+<rect x="742" y="142" class="l2 d17"/>
+<rect x="762" y="142" class="l3 d18"/>
+<rect x="782" y="142" class="l3 d19"/>
+<rect x="802" y="142" class="l3 d20"/>
+<rect x="822" y="142" class="l3 d21"/>
+<rect x="842" y="142" class="l3 d22"/>
+<rect x="862" y="142" class="l2 d23"/>
+<rect x="882" y="142" class="l1 d0"/>
+<rect x="902" y="142" class="l1 d1"/>
+<rect x="922" y="142" class="l0 d2"/>
+<rect x="942" y="142" class="l0 d3"/>
+<rect x="1042" y="142" class="l0 d8"/>
+<rect x="1062" y="142" class="l0 d9"/>
+<rect x="1142" y="142" class="l0 d13"/>
+<rect x="1162" y="142" class="l1 d14"/>
+<rect x="1182" y="142" class="l2 d15"/>
+<rect x="682" y="162" class="l0 d14"/>
+<rect x="702" y="162" class="l0 d15"/>
+<rect x="722" y="162" class="l1 d16"/>
+<rect x="742" y="162" class="l2 d17"/>
+<rect x="762" y="162" class="l2 d18"/>
+<rect x="782" y="162" class="l3 d19"/>
+<rect x="802" y="162" class="l3 d20"/>
+<rect x="822" y="162" class="l3 d21"/>
+<rect x="842" y="162" class="l3 d22"/>
+<rect x="862" y="162" class="l2 d23"/>
+<rect x="882" y="162" class="l2 d0"/>
+<rect x="902" y="162" class="l1 d1 s k4"/>
+<rect x="922" y="162" class="l1 d2"/>
+<rect x="942" y="162" class="l1 d3"/>
+<rect x="962" y="162" class="l0 d4"/>
+<rect x="982" y="162" class="l0 d5"/>
+<rect x="1002" y="162" class="l0 d6"/>
+<rect x="1022" y="162" class="l0 d7"/>
+<rect x="1042" y="162" class="l0 d8"/>
+<rect x="1062" y="162" class="l0 d9"/>
+<rect x="1082" y="162" class="l0 d10"/>
+<rect x="1102" y="162" class="l0 d11"/>
+<rect x="1122" y="162" class="l0 d12"/>
+<rect x="1142" y="162" class="l0 d13"/>
+<rect x="1162" y="162" class="l1 d14"/>
+<rect x="1182" y="162" class="l1 d15"/>
+<rect x="702" y="182" class="l0 d16"/>
+<rect x="722" y="182" class="l1 d17"/>
+<rect x="742" y="182" class="l2 d18"/>
+<rect x="762" y="182" class="l2 d19"/>
+<rect x="782" y="182" class="l3 d20"/>
+<rect x="802" y="182" class="l3 d21"/>
+<rect x="822" y="182" class="l3 d22"/>
+<rect x="842" y="182" class="l3 d23"/>
+<rect x="862" y="182" class="l3 d0"/>
+<rect x="882" y="182" class="l3 d1"/>
+<rect x="902" y="182" class="l2 d2"/>
+<rect x="922" y="182" class="l2 d3"/>
+<rect x="942" y="182" class="l1 d4"/>
+<rect x="962" y="182" class="l1 d5"/>
+<rect x="982" y="182" class="l1 d6"/>
+<rect x="1002" y="182" class="l0 d7"/>
+<rect x="1022" y="182" class="l1 d8 s k1"/>
+<rect x="1042" y="182" class="l1 d9"/>
+<rect x="1062" y="182" class="l1 d10"/>
+<rect x="1082" y="182" class="l1 d11"/>
+<rect x="1102" y="182" class="l1 d12"/>
+<rect x="1122" y="182" class="l1 d13"/>
+<rect x="1142" y="182" class="l0 d14"/>
+<rect x="1162" y="182" class="l0 d15"/>
+<rect x="1182" y="182" class="l0 d16"/>
+<rect x="702" y="202" class="l0 d17"/>
+<rect x="722" y="202" class="l1 d18"/>
+<rect x="742" y="202" class="l1 d19"/>
+<rect x="762" y="202" class="l2 d20"/>
+<rect x="782" y="202" class="l3 d21"/>
+<rect x="802" y="202" class="l4 d22"/>
+<rect x="822" y="202" class="l4 d23"/>
+<rect x="842" y="202" class="l4 d0"/>
+<rect x="862" y="202" class="l4 d1"/>
+<rect x="882" y="202" class="l4 d2"/>
+<rect x="902" y="202" class="l3 d3"/>
+<rect x="922" y="202" class="l3 d4"/>
+<rect x="942" y="202" class="l2 d5"/>
+<rect x="962" y="202" class="l2 d6"/>
+<rect x="982" y="202" class="l1 d7"/>
+<rect x="1002" y="202" class="l1 d8"/>
+<rect x="1022" y="202" class="l1 d9"/>
+<rect x="1042" y="202" class="l2 d10"/>
+<rect x="1062" y="202" class="l3 d11"/>
+<rect x="1082" y="202" class="l3 d12"/>
+<rect x="1102" y="202" class="l3 d13"/>
+<rect x="1122" y="202" class="l2 d14"/>
+<rect x="1142" y="202" class="l1 d15"/>
+<rect x="1162" y="202" class="l0 d16"/>
+<rect x="702" y="222" class="l0 d17"/>
+<rect x="722" y="222" class="l1 d18"/>
+<rect x="742" y="222" class="l1 d19"/>
+<rect x="762" y="222" class="l2 d20"/>
+<rect x="782" y="222" class="l3 d21"/>
+<rect x="802" y="222" class="l4 d22"/>
+<rect x="822" y="222" class="l4 d23"/>
+<rect x="842" y="222" class="l4 d0"/>
+<rect x="862" y="222" class="l4 d1"/>
+<rect x="882" y="222" class="l4 d2"/>
+<rect x="902" y="222" class="l4 d3 s k1"/>
+<rect x="922" y="222" class="l3 d4"/>
+<rect x="942" y="222" class="l3 d5"/>
+<rect x="962" y="222" class="l2 d6"/>
+<rect x="982" y="222" class="l2 d7"/>
+<rect x="1002" y="222" class="l2 d8"/>
+<rect x="1022" y="222" class="l2 d9"/>
+<rect x="1042" y="222" class="l3 d10"/>
+<rect x="1062" y="222" class="l4 d11 s k4"/>
+<rect x="1082" y="222" class="l5 d12"/>
+<rect x="1102" y="222" class="l4 d13"/>
+<rect x="1122" y="222" class="l3 d14"/>
+<rect x="1142" y="222" class="l1 d15"/>
+<rect x="1162" y="222" class="l0 d16"/>
+<rect x="722" y="242" class="l0 d19"/>
+<rect x="742" y="242" class="l1 d20"/>
+<rect x="762" y="242" class="l2 d21"/>
+<rect x="782" y="242" class="l2 d22"/>
+<rect x="802" y="242" class="l3 d23"/>
+<rect x="822" y="242" class="l4 d0"/>
+<rect x="842" y="242" class="l4 d1"/>
+<rect x="862" y="242" class="l4 d2"/>
+<rect x="882" y="242" class="l4 d3"/>
+<rect x="902" y="242" class="l4 d4"/>
+<rect x="922" y="242" class="l3 d5"/>
+<rect x="942" y="242" class="l3 d6"/>
+<rect x="962" y="242" class="l2 d7"/>
+<rect x="982" y="242" class="l2 d8"/>
+<rect x="1002" y="242" class="l2 d9"/>
+<rect x="1022" y="242" class="l3 d10"/>
+<rect x="1042" y="242" class="l4 d11"/>
+<rect x="1062" y="242" class="l5 d12"/>
+<rect x="1082" y="242" class="l5 d13"/>
+<rect x="1102" y="242" class="l5 d14"/>
+<rect x="1122" y="242" class="l4 d15"/>
+<rect x="1142" y="242" class="l2 d16"/>
+<rect x="1162" y="242" class="l1 d17"/>
+<rect x="722" y="262" class="l0 d19"/>
+<rect x="742" y="262" class="l1 d20"/>
+<rect x="762" y="262" class="l1 d21"/>
+<rect x="782" y="262" class="l2 d22"/>
+<rect x="802" y="262" class="l2 d23"/>
+<rect x="822" y="262" class="l3 d0"/>
+<rect x="842" y="262" class="l3 d1"/>
+<rect x="862" y="262" class="l3 d2"/>
+<rect x="882" y="262" class="l3 d3"/>
+<rect x="902" y="262" class="l3 d4"/>
+<rect x="922" y="262" class="l2 d5"/>
+<rect x="942" y="262" class="l2 d6"/>
+<rect x="962" y="262" class="l2 d7"/>
+<rect x="982" y="262" class="l1 d8"/>
+<rect x="1002" y="262" class="l2 d9"/>
+<rect x="1022" y="262" class="l3 d10"/>
+<rect x="1042" y="262" class="l4 d11"/>
+<rect x="1062" y="262" class="l5 d12"/>
+<rect x="1082" y="262" class="l5 d13"/>
+<rect x="1102" y="262" class="l5 d14"/>
+<rect x="1122" y="262" class="l4 d15"/>
+<rect x="1142" y="262" class="l2 d16"/>
+<rect x="1162" y="262" class="l1 d17"/>
+<rect x="2" y="282" class="l1 d8"/>
+<rect x="22" y="282" class="l1 d9"/>
+<rect x="42" y="282" class="l1 d10"/>
+<rect x="62" y="282" class="l1 d11"/>
+<rect x="82" y="282" class="l1 d12"/>
+<rect x="102" y="282" class="l1 d13"/>
+<rect x="122" y="282" class="l1 d14"/>
+<rect x="142" y="282" class="l1 d15"/>
+<rect x="162" y="282" class="l1 d16"/>
+<rect x="182" y="282" class="l1 d17"/>
+<rect x="202" y="282" class="l1 d18"/>
+<rect x="222" y="282" class="l1 d19"/>
+<rect x="242" y="282" class="l1 d20"/>
+<rect x="262" y="282" class="l1 d21"/>
+<rect x="282" y="282" class="l1 d22"/>
+<rect x="302" y="282" class="l1 d23"/>
+<rect x="322" y="282" class="l1 d0"/>
+<rect x="342" y="282" class="l1 d1"/>
+<rect x="362" y="282" class="l1 d2"/>
+<rect x="382" y="282" class="l1 d3"/>
+<rect x="402" y="282" class="l1 d4"/>
+<rect x="422" y="282" class="l1 d5"/>
+<rect x="442" y="282" class="l1 d6"/>
+<rect x="462" y="282" class="l0 d7"/>
+<rect x="482" y="282" class="l0 d8"/>
+<rect x="742" y="282" class="l0 d21"/>
+<rect x="762" y="282" class="l0 d22"/>
+<rect x="782" y="282" class="l1 d23"/>
+<rect x="802" y="282" class="l1 d0"/>
+<rect x="822" y="282" class="l2 d1"/>
+<rect x="842" y="282" class="l2 d2"/>
+<rect x="862" y="282" class="l2 d3"/>
+<rect x="882" y="282" class="l2 d4"/>
+<rect x="902" y="282" class="l2 d5"/>
+<rect x="922" y="282" class="l2 d6"/>
+<rect x="942" y="282" class="l1 d7"/>
+<rect x="962" y="282" class="l1 d8"/>
+<rect x="982" y="282" class="l1 d9 s k5"/>
+<rect x="1002" y="282" class="l1 d10"/>
+<rect x="1022" y="282" class="l2 d11"/>
+<rect x="1042" y="282" class="l4 d12"/>
+<rect x="1062" y="282" class="l5 d13"/>
+<rect x="1082" y="282" class="l5 d14"/>
+<rect x="1102" y="282" class="l5 d15"/>
+<rect x="1122" y="282" class="l3 d16"/>
+<rect x="1142" y="282" class="l2 d17"/>
+<rect x="1162" y="282" class="l0 d18"/>
+<rect x="2" y="302" class="l2 d9"/>
+<rect x="22" y="302" class="l2 d10"/>
+<rect x="42" y="302" class="l2 d11"/>
+<rect x="62" y="302" class="l3 d12"/>
+<rect x="82" y="302" class="l3 d13"/>
+<rect x="102" y="302" class="l3 d14"/>
+<rect x="122" y="302" class="l3 d15"/>
+<rect x="142" y="302" class="l3 d16"/>
+<rect x="162" y="302" class="l3 d17"/>
+<rect x="182" y="302" class="l3 d18"/>
+<rect x="202" y="302" class="l3 d19"/>
+<rect x="222" y="302" class="l3 d20"/>
+<rect x="242" y="302" class="l2 d21"/>
+<rect x="262" y="302" class="l2 d22"/>
+<rect x="282" y="302" class="l2 d23 s k1"/>
+<rect x="302" y="302" class="l2 d0"/>
+<rect x="322" y="302" class="l2 d1"/>
+<rect x="342" y="302" class="l2 d2"/>
+<rect x="362" y="302" class="l2 d3"/>
+<rect x="382" y="302" class="l2 d4"/>
+<rect x="402" y="302" class="l2 d5"/>
+<rect x="422" y="302" class="l2 d6"/>
+<rect x="442" y="302" class="l2 d7"/>
+<rect x="462" y="302" class="l1 d8"/>
+<rect x="482" y="302" class="l1 d9"/>
+<rect x="502" y="302" class="l0 d10"/>
+<rect x="782" y="302" class="l0 d0"/>
+<rect x="802" y="302" class="l0 d1"/>
+<rect x="822" y="302" class="l1 d2"/>
+<rect x="842" y="302" class="l1 d3"/>
+<rect x="862" y="302" class="l1 d4"/>
+<rect x="882" y="302" class="l1 d5"/>
+<rect x="902" y="302" class="l1 d6"/>
+<rect x="922" y="302" class="l1 d7"/>
+<rect x="942" y="302" class="l1 d8"/>
+<rect x="962" y="302" class="l0 d9"/>
+<rect x="982" y="302" class="l0 d10"/>
+<rect x="1002" y="302" class="l1 d11"/>
+<rect x="1022" y="302" class="l1 d12"/>
+<rect x="1042" y="302" class="l3 d13"/>
+<rect x="1062" y="302" class="l4 d14"/>
+<rect x="1082" y="302" class="l4 d15"/>
+<rect x="1102" y="302" class="l3 d16"/>
+<rect x="1122" y="302" class="l2 d17"/>
+<rect x="1142" y="302" class="l1 d18"/>
+<rect x="1162" y="302" class="l0 d19"/>
+</g>
+</g>
+<g font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif">
+<text x="74" y="96" fill="#6E48CF" font-size="15" font-weight="700" letter-spacing="4" class="fade">JAIME PRADA  /  DEVELOPER PROFILE</text>
+<text x="70" y="168" fill="#2A1660" font-size="58" font-weight="800" letter-spacing="-1" class="fade" style="animation-delay:.15s">Full Stack Developer</text>
+</g>
+<text x="50" y="222" class="mono" style="fill:#2A1660">&gt;</text>
+<text x="72" y="222" class="mono" clip-path="url(#c0)">Java · Spring Boot · PostgreSQL</text>
+<text x="72" y="222" class="mono" clip-path="url(#c1)">Python · FastAPI · LangGraph</text>
+<text x="72" y="222" class="mono" clip-path="url(#c2)">Node.js · React · Tailwind</text>
+<text x="72" y="222" class="mono" clip-path="url(#c3)">APIs, web apps &amp; AI agents</text>
+<rect class="caret" x="72" y="203" width="11" height="24" fill="#6E48CF" rx="2"><animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.0813;0.1938;0.2313;0.3312;0.4437;0.4813;0.5813;0.6937;0.7312;0.8313;0.9437;0.9812;1.0000" values="72.0;465.9;465.9;72.0;428.0;428.0;72.0;402.7;402.7;72.0;402.7;402.7;72.0;72.0"/></rect>
 </svg>

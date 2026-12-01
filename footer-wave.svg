@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Animated pixel wave">
+<style>
+.t rect{width:16px;height:16px;rx:4px;ry:4px}
+.t rect{animation:pulse 5.3s ease-in-out infinite}
+.l0{fill:#EEE8FA}
+.l1{fill:#DCD0F5}
+.l2{fill:#C4B1EE}
+.l3{fill:#A386E4}
+.l4{fill:#8662DA}
+.l5{fill:#6E48CF}
+.d0{animation-delay:0.00s}
+.d1{animation-delay:-0.22s}
+.d2{animation-delay:-0.44s}
+.d3{animation-delay:-0.66s}
+.d4{animation-delay:-0.88s}
+.d5{animation-delay:-1.10s}
+.d6{animation-delay:-1.32s}
+.d7{animation-delay:-1.54s}
+.d8{animation-delay:-1.76s}
+.d9{animation-delay:-1.98s}
+.d10{animation-delay:-2.20s}
+.d11{animation-delay:-2.42s}
+.d12{animation-delay:-2.64s}
+.d13{animation-delay:-2.86s}
+.d14{animation-delay:-3.08s}
+.d15{animation-delay:-3.30s}
+.d16{animation-delay:-3.52s}
+.d17{animation-delay:-3.74s}
+.d18{animation-delay:-3.96s}
+.d19{animation-delay:-4.18s}
+.d20{animation-delay:-4.40s}
+.d21{animation-delay:-4.62s}
+.d22{animation-delay:-4.84s}
+.d23{animation-delay:-5.06s}
+.k0{animation:pulse 5.3s ease-in-out infinite,spark 6s ease-in-out 0.0s infinite}
+.k1{animation:pulse 5.3s ease-in-out infinite,spark 7s ease-in-out -1.3s infinite}
+.k2{animation:pulse 5.3s ease-in-out infinite,spark 8s ease-in-out -2.6s infinite}
+.k3{animation:pulse 5.3s ease-in-out infinite,spark 9s ease-in-out -3.9s infinite}
+.k4{animation:pulse 5.3s ease-in-out infinite,spark 10s ease-in-out -5.2s infinite}
+.k5{animation:pulse 5.3s ease-in-out infinite,spark 11s ease-in-out -6.5s infinite}
+.k6{animation:pulse 5.3s ease-in-out infinite,spark 12s ease-in-out -7.8s infinite}
+.k7{animation:pulse 5.3s ease-in-out infinite,spark 13s ease-in-out -9.1s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes spark{0%,80%,100%{fill-opacity:1}88%{fill:#6E48CF;fill-opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g class="t">
+<rect x="82" y="7" class="l0 d4"/>
+<rect x="102" y="7" class="l0 d5"/>
+<rect x="122" y="7" class="l0 d6"/>
+<rect x="142" y="7" class="l0 d7"/>
+<rect x="162" y="7" class="l0 d8"/>
+<rect x="182" y="7" class="l0 d9"/>
+<rect x="562" y="7" class="l0 d4"/>
+<rect x="582" y="7" class="l0 d5"/>
+<rect x="602" y="7" class="l0 d6"/>
+<rect x="622" y="7" class="l0 d7"/>
+<rect x="642" y="7" class="l0 d8"/>
+<rect x="662" y="7" class="l0 d9"/>
+<rect x="682" y="7" class="l0 d10"/>
+<rect x="702" y="7" class="l0 d11"/>
+<rect x="722" y="7" class="l0 d12"/>
+<rect x="742" y="7" class="l0 d13"/>
+<rect x="762" y="7" class="l0 d14"/>
+<rect x="782" y="7" class="l0 d15"/>
+<rect x="802" y="7" class="l0 d16"/>
+<rect x="1042" y="7" class="l0 d4"/>
+<rect x="1062" y="7" class="l0 d5"/>
+<rect x="1082" y="7" class="l0 d6"/>
+<rect x="1102" y="7" class="l1 d7"/>
+<rect x="1122" y="7" class="l1 d8"/>
+<rect x="1142" y="7" class="l1 d9"/>
+<rect x="1162" y="7" class="l1 d10"/>
+<rect x="1182" y="7" class="l0 d11"/>
+<rect x="2" y="27" class="l0 d0"/>
+<rect x="22" y="27" class="l0 d1"/>
+<rect x="42" y="27" class="l1 d2"/>
+<rect x="62" y="27" class="l1 d3"/>
+<rect x="82" y="27" class="l1 d4"/>
+<rect x="102" y="27" class="l1 d5"/>
+<rect x="122" y="27" class="l1 d6"/>
+<rect x="142" y="27" class="l1 d7 s k6"/>
+<rect x="162" y="27" class="l0 d8"/>
+<rect x="182" y="27" class="l0 d9"/>
+<rect x="202" y="27" class="l0 d10"/>
+<rect x="462" y="27" class="l0 d23"/>
+<rect x="482" y="27" class="l0 d0"/>
+<rect x="502" y="27" class="l0 d1"/>
+<rect x="522" y="27" class="l1 d2 s k0"/>
+<rect x="542" y="27" class="l1 d3"/>
+<rect x="562" y="27" class="l1 d4"/>
+<rect x="582" y="27" class="l1 d5"/>
+<rect x="602" y="27" class="l1 d6"/>
+<rect x="622" y="27" class="l2 d7"/>
+<rect x="642" y="27" class="l2 d8"/>
+<rect x="662" y="27" class="l2 d9"/>
+<rect x="682" y="27" class="l1 d10"/>
+<rect x="702" y="27" class="l1 d11"/>
+<rect x="722" y="27" class="l1 d12"/>
+<rect x="742" y="27" class="l1 d13"/>
+<rect x="762" y="27" class="l1 d14"/>
+<rect x="782" y="27" class="l1 d15"/>
+<rect x="802" y="27" class="l0 d16"/>
+<rect x="822" y="27" class="l0 d17"/>
+<rect x="842" y="27" class="l0 d18"/>
+<rect x="1022" y="27" class="l0 d3"/>
+<rect x="1042" y="27" class="l0 d4"/>
+<rect x="1062" y="27" class="l1 d5"/>
+<rect x="1082" y="27" class="l1 d6"/>
+<rect x="1102" y="27" class="l1 d7"/>
+<rect x="1122" y="27" class="l1 d8"/>
+<rect x="1142" y="27" class="l2 d9"/>
+<rect x="1162" y="27" class="l1 d10"/>
+<rect x="1182" y="27" class="l1 d11"/>
+<rect x="2" y="47" class="l1 d1"/>
+<rect x="22" y="47" class="l1 d2"/>
+<rect x="42" y="47" class="l1 d3"/>
+<rect x="62" y="47" class="l2 d4"/>
+<rect x="82" y="47" class="l2 d5 s k3"/>
+<rect x="102" y="47" class="l2 d6"/>
+<rect x="122" y="47" class="l1 d7 s k4"/>
+<rect x="142" y="47" class="l1 d8"/>
+<rect x="162" y="47" class="l1 d9"/>
+<rect x="182" y="47" class="l1 d10"/>
+<rect x="202" y="47" class="l1 d11"/>
+<rect x="222" y="47" class="l0 d12"/>
+<rect x="242" y="47" class="l0 d13"/>
+<rect x="262" y="47" class="l0 d14"/>
+<rect x="322" y="47" class="l0 d17"/>
+<rect x="342" y="47" class="l0 d18"/>
+<rect x="362" y="47" class="l0 d19"/>
+<rect x="382" y="47" class="l0 d20"/>
+<rect x="402" y="47" class="l0 d21"/>
+<rect x="422" y="47" class="l1 d22"/>
+<rect x="442" y="47" class="l1 d23"/>
+<rect x="462" y="47" class="l1 d0"/>
+<rect x="482" y="47" class="l1 d1"/>
+<rect x="502" y="47" class="l1 d2"/>
+<rect x="522" y="47" class="l2 d3"/>
+<rect x="542" y="47" class="l2 d4"/>
+<rect x="562" y="47" class="l2 d5"/>
+<rect x="582" y="47" class="l3 d6"/>
+<rect x="602" y="47" class="l3 d7"/>
+<rect x="622" y="47" class="l3 d8"/>
+<rect x="642" y="47" class="l3 d9"/>
+<rect x="662" y="47" class="l3 d10"/>
+<rect x="682" y="47" class="l3 d11"/>
+<rect x="702" y="47" class="l2 d12"/>
+<rect x="722" y="47" class="l2 d13"/>
+<rect x="742" y="47" class="l2 d14"/>
+<rect x="762" y="47" class="l1 d15"/>
+<rect x="782" y="47" class="l1 d16"/>
+<rect x="802" y="47" class="l1 d17"/>
+<rect x="822" y="47" class="l0 d18"/>
+<rect x="842" y="47" class="l0 d19"/>
+<rect x="862" y="47" class="l0 d20"/>
+<rect x="882" y="47" class="l0 d21"/>
+<rect x="902" y="47" class="l0 d22"/>
+<rect x="982" y="47" class="l0 d2"/>
+<rect x="1002" y="47" class="l0 d3"/>
+<rect x="1022" y="47" class="l1 d4"/>
+<rect x="1042" y="47" class="l1 d5"/>
+<rect x="1062" y="47" class="l1 d6"/>
+<rect x="1082" y="47" class="l2 d7"/>
+<rect x="1102" y="47" class="l2 d8"/>
+<rect x="1122" y="47" class="l3 d9"/>
+<rect x="1142" y="47" class="l3 d10"/>
+<rect x="1162" y="47" class="l3 d11"/>
+<rect x="1182" y="47" class="l2 d12"/>
+<rect x="2" y="67" class="l2 d1"/>
+<rect x="22" y="67" class="l2 d2"/>
+<rect x="42" y="67" class="l2 d3"/>
+<rect x="62" y="67" class="l3 d4"/>
+<rect x="82" y="67" class="l3 d5"/>
+<rect x="102" y="67" class="l3 d6"/>
+<rect x="122" y="67" class="l3 d7"/>
+<rect x="142" y="67" class="l2 d8"/>
+<rect x="162" y="67" class="l2 d9"/>
+<rect x="182" y="67" class="l2 d10"/>
+<rect x="202" y="67" class="l1 d11 s k3"/>
+<rect x="222" y="67" class="l1 d12"/>
+<rect x="242" y="67" class="l1 d13"/>
+<rect x="262" y="67" class="l1 d14"/>
+<rect x="282" y="67" class="l1 d15"/>
+<rect x="302" y="67" class="l1 d16"/>
+<rect x="322" y="67" class="l1 d17"/>
+<rect x="342" y="67" class="l1 d18"/>
+<rect x="362" y="67" class="l1 d19"/>
+<rect x="382" y="67" class="l1 d20"/>
+<rect x="402" y="67" class="l2 d21"/>
+<rect x="422" y="67" class="l2 d22"/>
+<rect x="442" y="67" class="l2 d23 s k7"/>
+<rect x="462" y="67" class="l2 d0"/>
+<rect x="482" y="67" class="l2 d1"/>
+<rect x="502" y="67" class="l3 d2"/>
+<rect x="522" y="67" class="l3 d3"/>
+<rect x="542" y="67" class="l3 d4"/>
+<rect x="562" y="67" class="l4 d5"/>
+<rect x="582" y="67" class="l4 d6"/>
+<rect x="602" y="67" class="l4 d7"/>
+<rect x="622" y="67" class="l4 d8"/>
+<rect x="642" y="67" class="l4 d9"/>
+<rect x="662" y="67" class="l4 d10"/>
+<rect x="682" y="67" class="l3 d11"/>
+<rect x="702" y="67" class="l3 d12"/>
+<rect x="722" y="67" class="l3 d13"/>
+<rect x="742" y="67" class="l2 d14"/>
+<rect x="762" y="67" class="l2 d15"/>
+<rect x="782" y="67" class="l1 d16 s k0"/>
+<rect x="802" y="67" class="l1 d17"/>
+<rect x="822" y="67" class="l1 d18"/>
+<rect x="842" y="67" class="l1 d19"/>
+<rect x="862" y="67" class="l1 d20"/>
+<rect x="882" y="67" class="l1 d21"/>
+<rect x="902" y="67" class="l1 d22"/>
+<rect x="922" y="67" class="l1 d23"/>
+<rect x="942" y="67" class="l1 d0"/>
+<rect x="962" y="67" class="l1 d1 s k1"/>
+<rect x="982" y="67" class="l1 d2"/>
+<rect x="1002" y="67" class="l1 d3"/>
+<rect x="1022" y="67" class="l1 d4"/>
+<rect x="1042" y="67" class="l2 d5"/>
+<rect x="1062" y="67" class="l3 d6"/>
+<rect x="1082" y="67" class="l3 d7"/>
+<rect x="1102" y="67" class="l4 d8"/>
+<rect x="1122" y="67" class="l4 d9"/>
+<rect x="1142" y="67" class="l4 d10"/>
+<rect x="1162" y="67" class="l4 d11"/>
+<rect x="1182" y="67" class="l4 d12"/>
+<rect x="2" y="87" class="l2 d2"/>
+<rect x="22" y="87" class="l3 d3"/>
+<rect x="42" y="87" class="l3 d4"/>
+<rect x="62" y="87" class="l4 d5"/>
+<rect x="82" y="87" class="l4 d6"/>
+<rect x="102" y="87" class="l4 d7"/>
+<rect x="122" y="87" class="l4 d8"/>
+<rect x="142" y="87" class="l4 d9"/>
+<rect x="162" y="87" class="l3 d10"/>
+<rect x="182" y="87" class="l3 d11"/>
+<rect x="202" y="87" class="l3 d12"/>
+<rect x="222" y="87" class="l2 d13"/>
+<rect x="242" y="87" class="l2 d14"/>
+<rect x="262" y="87" class="l2 d15"/>
+<rect x="282" y="87" class="l2 d16 s k5"/>
+<rect x="302" y="87" class="l2 d17"/>
+<rect x="322" y="87" class="l3 d18"/>
+<rect x="342" y="87" class="l3 d19"/>
+<rect x="362" y="87" class="l3 d20"/>
+<rect x="382" y="87" class="l3 d21"/>
+<rect x="402" y="87" class="l3 d22"/>
+<rect x="422" y="87" class="l3 d23"/>
+<rect x="442" y="87" class="l3 d0"/>
+<rect x="462" y="87" class="l3 d1"/>
+<rect x="482" y="87" class="l3 d2"/>
+<rect x="502" y="87" class="l3 d3"/>
+<rect x="522" y="87" class="l4 d4"/>
+<rect x="542" y="87" class="l4 d5"/>
+<rect x="562" y="87" class="l4 d6"/>
+<rect x="582" y="87" class="l4 d7"/>
+<rect x="602" y="87" class="l5 d8"/>
+<rect x="622" y="87" class="l5 d9"/>
+<rect x="642" y="87" class="l5 d10"/>
+<rect x="662" y="87" class="l4 d11"/>
+<rect x="682" y="87" class="l4 d12"/>
+<rect x="702" y="87" class="l4 d13"/>
+<rect x="722" y="87" class="l3 d14"/>
+<rect x="742" y="87" class="l3 d15"/>
+<rect x="762" y="87" class="l2 d16 s k4"/>
+<rect x="782" y="87" class="l2 d17"/>
+<rect x="802" y="87" class="l2 d18"/>
+<rect x="822" y="87" class="l2 d19"/>
+<rect x="842" y="87" class="l2 d20"/>
+<rect x="862" y="87" class="l2 d21"/>
+<rect x="882" y="87" class="l2 d22"/>
+<rect x="902" y="87" class="l2 d23"/>
+<rect x="922" y="87" class="l2 d0"/>
+<rect x="942" y="87" class="l2 d1"/>
+<rect x="962" y="87" class="l2 d2"/>
+<rect x="982" y="87" class="l2 d3"/>
+<rect x="1002" y="87" class="l2 d4"/>
+<rect x="1022" y="87" class="l2 d5"/>
+<rect x="1042" y="87" class="l3 d6"/>
+<rect x="1062" y="87" class="l3 d7"/>
+<rect x="1082" y="87" class="l4 d8"/>
+<rect x="1102" y="87" class="l4 d9"/>
+<rect x="1122" y="87" class="l5 d10"/>
+<rect x="1142" y="87" class="l5 d11"/>
+<rect x="1162" y="87" class="l5 d12"/>
+<rect x="1182" y="87" class="l4 d13"/>
+</g>
+</svg>
