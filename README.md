@@ -18,6 +18,8 @@
 
 ## 👨‍💻 About me
 
+<img align="right" width="190" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/capybara-hello.gif" alt="Pixel art capybara waving hello" />
+
 - 🔧 I work across the whole stack — from **REST APIs** in Java/Spring Boot, FastAPI and Node.js to **React** frontends.
 - 🤖 Building **AI agent workflows** with LangGraph: multi-step orchestration with human review in the loop.
 - 🔗 Automating business processes and integrations with **Zoho CRM**.
@@ -98,7 +100,7 @@
 </div>
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/capybara-pixel.gif" alt="Pixel art capybara walking, meeting a butterfly and eating grass" />
+  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/capybara-walk.gif" alt="Pixel art capybara walking, meeting a butterfly and eating grass" />
 </div>
 
 <div align="center">
