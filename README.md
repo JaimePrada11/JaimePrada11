@@ -1,12 +1,12 @@
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/profile-banner.svg?v=3" alt="Jaime Prada — Full Stack Developer" />
+  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/banner-pixel.svg" alt="Jaime Prada — Full Stack Developer" />
 </div>
 
 <div align="center">
 
 ### Hi, I'm Jaime 👋
 
-**Full Stack Developer** from Colombia 🇨🇴 — I build web apps end to end: APIs, databases, interfaces, CRM integrations and AI agents.
+**Full Stack Developer** from Colombia — I build web apps end to end: APIs, databases, interfaces, CRM integrations and AI agents.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jprada11/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jandrespradato.11@gmail.com)
