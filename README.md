@@ -1,15 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:312e81,100:0891b2&height=220&section=header&text=Jaime%20Prada&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20%7C%20Java%20%7C%20Spring%20Boot&descSize=17&descAlignY=60" width="100%" alt="Jaime Prada — Backend Developer" />
+  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/profile-banner.svg?v=1" alt="Jaime Prada — Backend Developer" />
 </div>
 
 <div align="center">
 
-### Hey, I'm Jaime 👋
-
 I build practical software and enjoy solving problems through code.  
 Currently learning **Node.js and Express** and growing my backend development skills.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jprada11/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jprada11/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jandrespradato.11@gmail.com)
 
 </div>
@@ -28,7 +26,7 @@ Currently learning **Node.js and Express** and growing my backend development sk
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-> **Currently exploring:** Node.js · Express · backend development
+> **Currently exploring:** Node.js · Express
 
 ## 🚀 Featured Projects
 
@@ -52,14 +50,9 @@ Currently learning **Node.js and Express** and growing my backend development sk
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JaimePrada11&show_icons=true&hide_border=true&theme=tokyonight" alt="Jaime's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaimePrada11&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
-</div>
-
-### 💣 Bomberman Contribution Graph
-
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/output/bomberman-contribution-graph.svg?v=4" alt="Bomberman contribution graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/output/bomberman-contribution-graph.svg?v=5" alt="Bomberman contribution graph" />
+  <br />
+  <sub>My contribution activity across the past year</sub>
 </div>
 
 ---
