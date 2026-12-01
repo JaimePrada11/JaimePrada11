@@ -1,79 +1,64 @@
-<h1 align="center">Hi there, I'm Jaime Prada! 👋</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400px"/>
-</p>
+# Hey, I'm Jaime Prada 👋
 
----
+### Junior Backend Developer
 
-## 💻 About Me
+I enjoy building practical applications and finding simple solutions to complex problems.
 
-🚀 **Junior Backend Developer** passionate about building scalable and efficient backend solutions. I focus on delivering high-impact results with a strategic vision. 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jprada11/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jandrespradato.11@gmail.com)
 
-### 🔥 My Strengths:
-- 🧠 **Logical thinking** for solving complex problems.
-- 🎯 **Goal-oriented** to drive projects to success.
-- 🔍 **Attention to detail** to ensure high-quality solutions.
-- 🤝 **Collaboration & leadership** to foster innovation.
-
-💡 Currently learning **Node.js & Express** to expand my backend expertise!
+</div>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## About
 
-### 🚀 Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
+I'm a junior developer focused on backend development. I work with Java and Spring Boot, and I'm currently learning **Node.js and Express**.
 
-### 🌐 Backend & Frontend
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-</p>
+## Technologies
 
-### 🗄️ Databases
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sql&logoColor=white"/>
-</p>
+**Languages**
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-## 📊 GitHub Stats
+**Frameworks and tools**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JaimePrada11&show_icons=true&theme=radical" alt="GitHub Stats" />
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaimePrada11&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+**Databases**
 
----
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sql&logoColor=white)
 
-## 👾 Bomberman Contribution Graph
+## GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=JaimePrada11&show_icons=true&hide_border=true&theme=tokyonight" alt="Jaime's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaimePrada11&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+</div>
+
+### Bomberman contributions
 
 ![Bomberman contribution graph](https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/output/bomberman-contribution-graph.svg?v=4)
 
----
+## Projects
 
-## 🚀 Projects
-Feel free to check out my repositories to see what I'm working on! I'm always open to collaboration and feedback.
-
-## 📬 Connect with Me
-
-I'm always happy to connect with other developers, share ideas, and collaborate on exciting projects. Feel free to reach out to me through any of the platforms below:
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jprada11/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:jandrespradato.11@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+[Browse my repositories →](https://github.com/JaimePrada11?tab=repositories)
 
 ---
+
+<div align="center">
+
+Open to collaboration and happy to connect.
+
+[LinkedIn](https://www.linkedin.com/in/jprada11/) · [Email](mailto:jandrespradato.11@gmail.com)
+
+</div>
