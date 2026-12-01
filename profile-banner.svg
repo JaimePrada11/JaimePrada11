@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Jaime Prada — Backend Developer</title>
+  <desc id="desc">A dark navy and teal developer banner with Java and Spring Boot focus.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#064e5b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#cbd5e1" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="28" fill="url(#grid)"/>
+  <circle cx="1040" cy="32" r="190" fill="#22d3ee" fill-opacity=".08"/>
+  <circle cx="1125" cy="270" r="130" fill="#818cf8" fill-opacity=".10"/>
+  <path d="M0 245C240 205 330 330 610 260s402-95 590-47" fill="none" stroke="url(#accent)" stroke-opacity=".45" stroke-width="2"/>
+  <rect x="62" y="54" width="8" height="190" rx="4" fill="url(#accent)"/>
+  <text x="96" y="91" fill="#67e8f9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">JAIME PRADA  /  DEVELOPER PROFILE</text>
+  <text x="94" y="157" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Backend Developer</text>
+  <text x="97" y="198" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="21">Java · Spring Boot · PostgreSQL</text>
+  <text x="97" y="232" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="17">Currently exploring Node.js and Express</text>
+  <g transform="translate(930 94)">
+    <rect x="0" y="0" width="188" height="116" rx="18" fill="#0f172a" fill-opacity=".72" stroke="#67e8f9" stroke-opacity=".48"/>
+    <circle cx="24" cy="22" r="5" fill="#fb7185"/>
+    <circle cx="42" cy="22" r="5" fill="#fbbf24"/>
+    <circle cx="60" cy="22" r="5" fill="#34d399"/>
+    <path d="M61 55 43 72l18 17M127 55l18 17-18 17M105 49 83 95" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  </g>
+</svg>
