@@ -56,7 +56,7 @@
 
 ## 👾 Bomberman Contribution Graph
 
-![Bomberman contribution graph](https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/output/bomberman-contribution-graph.svg?v=2)
+![Bomberman contribution graph](https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/output/bomberman-contribution-graph.svg?v=3)
 
 ---
 
