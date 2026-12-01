@@ -7,6 +7,8 @@ on:
   push:
     branches:
       - main
+    paths:
+      - ".github/workflows/generate-bomberman.yml"
 
 jobs:
   generate:
@@ -23,6 +25,10 @@ jobs:
           github_token: ${{ secrets.PRIVATE_CONTRIBUTIONS_TOKEN }}
           games: bomberman
           hide_month_labels: "false"
+
+      - name: Extend Bomberman animation duration
+        run: |
+          node -e 'const fs = require("fs"); for (const name of fs.readdirSync("dist")) { if (!name.startsWith("bomberman-contribution-graph") || !name.endsWith(".svg")) continue; const path = `dist/${name}`; const svg = fs.readFileSync(path, "utf8").replace(/dur="(\\d+)ms"/g, (_, ms) => `dur="${Number(ms) * 2}ms"`); fs.writeFileSync(path, svg); }'
 
       - name: Publish generated SVG
         uses: crazy-max/ghaction-github-pages@v3.1.0
