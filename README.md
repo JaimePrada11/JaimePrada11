@@ -110,5 +110,3 @@
 [LinkedIn](https://www.linkedin.com/in/jprada11/) · [Email](mailto:jandrespradato.11@gmail.com)
 
 </div>
-
-<img width="100%" src="https://raw.githubusercontent.com/JaimePrada11/JaimePrada11/main/footer-wave.svg?v=1" alt="" />
